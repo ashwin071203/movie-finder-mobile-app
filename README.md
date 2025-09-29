@@ -1,50 +1,45 @@
-# Welcome to your Expo app 👋
+project:
+  name: **Movie Finder App**
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+description: 
+    A modern **React Native Android application** built with **Expo**, **Tailwind CSS**, and **Appwrite**.
+    Users can **search, explore, and discover movies** in real-time using a movie API.
 
-## Get started
+features:
+  - "**Search Movies**: Instantly find movies by title."
+  - "**Movie Details**: View ratings, posters, and detailed info."
+  - "**Responsive UI**: Tailwind CSS for sleek and modern design."
 
-1. Install dependencies
+**technologies:**
 
-   ```bash
-   npm install
-   ```
 
-2. Start the app
+**frontend:**
+React Native,
+Expo,Tailwind CSS,
+**backend:**
+    - Appwrite,
+**api:**
+    - Movie API (TMDB)
 
-   ```bash
-   npx expo start
-   ```
+**Download:**
 
-In the output, you'll find options to open the app in a
+  link: "https://expo.dev/accounts/ashwin071203/projects/rn-movie-app/builds/a3fd3631-2b21-44b5-a711-ffde7714308f"
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+  <img width="200" height="200" alt="Screenshot 2025-09-28 232858" src="https://github.com/user-attachments/assets/d6f6d7c1-0341-4ee1-aae1-ef0f2e914662" />
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+or scan using this link to download the application
 
-## Get a fresh project
+instructions:
+    - Open the link on your Android device to download the APK.
+    - Ensure that 'Install from Unknown Sources' is enabled on your device.
+    - Tap the downloaded APK to install the app.
+    - Share this link to allow others to install the app.
+    - For production distribution or Play Store submission, create a production APK or AAB using Expo EAS Build.
+    
 
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+**usage:**
+  **description:** 
+    Open the app on an Android Emulator or **Expo Go**. 
+    Use the search bar to find movies, tap on a movie for details.
+**contributing: **
+  Contributions are welcome! Fork the repo, make your changes, and submit a pull request.
